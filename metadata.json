@@ -1,0 +1,7 @@
+{
+  "name": "Momentum AI: Future Glance",
+  "description": "An AI-powered tool that analyzes person in an image and predicts their next possible actions, generating consistent visual outcomes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
